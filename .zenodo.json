@@ -1,0 +1,20 @@
+{
+  "title": "MATLAB Student Project Template",
+  "description": "<p>Small MATLAB project skeleton for engineering students: inputs in one file, model separate from plots, comparison with an exact solution, grid-independence check and automatic tests. The guide is in Persian.</p><p>Source: <a href=\"https://github.com/sharifpr-ir/matlab-student-project-template\">https://github.com/sharifpr-ir/matlab-student-project-template</a>. Maintained by <a href=\"https://sharifpr.ir/\">Sharif Project</a>.</p>",
+  "creators": [
+    {
+      "name": "Sharif Project"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "MATLAB",
+    "engineering education",
+    "verification",
+    "grid independence",
+    "template"
+  ],
+  "language": "fas"
+}
